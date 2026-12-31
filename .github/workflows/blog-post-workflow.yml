@@ -18,7 +18,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Pull in dev.to posts
-        uses: muzhawir/blog-post-workflow@v1.0.0
+        uses: muzhawir/rss-to-readme@v1.1.0
         with:
           feed_list: "https://dev.to/feed/muzhawir"
           max_post_count: 20
